@@ -1,0 +1,1534 @@
+/* Mixtape - Regular (400) */
+@font-face {
+  font-family: 'Mixtape';
+  src: url('https://cdn.prod.website-files.com/679cb9cacf00799ba4b4c985/68cab20c0e1c2178793b353b_Mixtape-NormalRegular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+/* Mixtape - Regular Italic (400) */
+@font-face {
+  font-family: 'Mixtape';
+  src: url('https://cdn.prod.website-files.com/679cb9cacf00799ba4b4c985/68cab21812a127abbbb137a6_Mixtape-NormalRegularItalic.otf') format('opentype');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+/* Mixtape - Medium (500) */
+@font-face {
+  font-family: 'Mixtape';
+  src: url('https://cdn.prod.website-files.com/679cb9cacf00799ba4b4c985/68ca9eea634ed645ce7dfec4_Mixtape-NormalMedium.otf') format('opentype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+/* Mixtape - SemiBold (600) */
+@font-face {
+  font-family: 'Mixtape';
+  src: url('https://cdn.prod.website-files.com/679cb9cacf00799ba4b4c985/68ca9eead3592b9b0feee94b_Mixtape-NormalSemiBold.otf') format('opentype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Mixtape Extra Condensed - Extra Bold (800) */
+@font-face {
+  font-family: 'Mixtape Extra Condensed';
+  src: url('https://cdn.prod.website-files.com/679cb9cacf00799ba4b4c985/68396a14a9b4604f87fdbba4_MixtapeExtraCondensed-ExtraBold.otf') format('opentype');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* font-family: mixTape_extra_bold; */
+    font-family: 'Mixtape Extra Condensed';
+    background-color: #E4E4E4;
+}
+
+@font-face {
+    font-family: "Mixtape";
+    src: url("https://cdn.prod.website-files.com/679cb9cacf00799ba4b4c985/68cab20c0e1c2178793b353b_Mixtape-NormalRegular.otf")
+        format("opentype");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+.nav-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 22px;
+    z-index: 1000;
+    background: transparent;
+    font-family: "Mixtape", sans-serif;
+    font-weight: 400;
+    color: #343232;
+}
+
+.nav-container p {
+    margin: 0;
+    padding: 0;
+    background: transparent;
+    font-family: "Mixtape", sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 1;
+    opacity: 0.8;
+    letter-spacing: 0.1em;
+    white-space: nowrap;
+}
+
+.nav-left-items,
+.nav-right-items {
+    display: flex;
+    align-items: center;
+    background: transparent;
+}
+
+.nav-left-items {
+    gap: 10vw;
+}
+
+.nav-right-items {
+    gap: 25vw;
+}
+
+.hero-text-content{
+    text-align: center;
+    margin-top: 200px;
+}
+
+.hero-text-item{
+   
+    font-size: 12vw;
+    line-height: 0.85;
+    letter-spacing: -8px;
+}
+.video-section{
+    margin: 0 24px;
+    height: 100vh;
+    overflow: hidden;
+    border-radius: 8px;
+    margin-top: 200px;
+}
+.video-section iframe{
+    width:100%;
+    height:100%;
+    border-radius: 10px;
+}
+.cursor-follower {
+    position: fixed;
+    width: 20px;
+    height: 20px;
+
+    top: 0;
+    left: 0;
+
+    border-radius: 50%;
+    background: blue;
+
+    pointer-events: none;
+    z-index: 10000;
+
+    transform: translate(14px, 14px);
+
+    transition: opacity 3s ease;
+}
+
+.cursor-follower.cursor-hidden {
+    opacity: 0;
+}
+
+
+
+.hero-container {
+    position: relative;
+}
+
+.hero-preview {
+    position: fixed;
+    width: 270px;
+    height: 350px;
+
+    overflow: hidden;
+
+    pointer-events: none;
+
+    opacity: 0;
+
+    z-index: 10009;
+    transform: translate(-5%,-5%);
+
+    transition: opacity 0.5s ease;
+
+    background: transparent;
+}
+
+.hero-preview video {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+
+    background: transparent;
+}
+
+
+
+.about-section{
+    min-height: 80vh;
+    padding: 8rem 2rem;
+    text-align: center;
+}
+
+.about-subtitle{
+    font-size: 14px;
+    letter-spacing: 4px;
+    background: transparent;
+    font-family: "Mixtape", sans-serif;
+    font-weight: 400;
+    cursor: pointer;
+    padding: 30px 0;
+}
+
+.about-heading{
+    font-size: 5vw;
+    line-height: 0.95;
+    text-transform: uppercase;
+    max-width: 90%;
+    margin: 0 auto;
+    background: transparent;
+}
+
+
+
+/* ========================================
+   DETAIL + PLAYGROUND HOVER PREVIEWS
+======================================== */
+
+.detail-trigger,
+.playground-trigger {
+    position: relative;
+    cursor: pointer;
+
+    text-decoration: underline;
+    text-decoration-thickness: 4px;
+    text-underline-offset: 3px;
+}
+
+
+/* Preview containers */
+
+.detail-preview,
+.playground-preview {
+    position: fixed;
+
+    width: 220px;
+    height: 160px;
+
+    overflow: hidden;
+
+    pointer-events: none;
+
+    opacity: 0;
+
+    z-index: 10001;
+
+    transform: translate(20px, 20px);
+
+    transition: opacity 0.2s ease;
+
+    background: transparent;
+}
+
+
+/* Preview images */
+
+.detail-preview img,
+.playground-preview img {
+    width: 100%;
+    height: 100%;
+
+    display: block;
+
+    object-fit: cover;
+
+    background: transparent;
+}
+
+
+
+.projects-section{
+    height: 210vh;
+    padding: 8rem 2rem;
+    margin-bottom: 300px;
+}
+
+.projects-top p{
+    font-size: 14px;
+    letter-spacing: 4px;
+    background: transparent;
+    font-family: "Mixtape", sans-serif;
+    font-weight: 400;
+}
+
+.project-title{
+    margin-top: 8rem;
+    text-align: center;
+}
+
+.project-title h1{
+    font-size: 12vw;
+    line-height: 0.85;
+}
+/* =========================
+   PROJECT ROWS
+========================= */
+.project-card-row1,
+.project-card-row2 {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    padding: 0 18px;
+}
+
+.project-card-row1 {
+    margin-top: 140px;
+}
+
+.project-card-row2 {
+    margin-top: 30px;
+}
+/* =========================
+   PROJECT CARD
+========================= */
+
+.project-card {
+    width: 100%;
+    height: 735px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 6px;
+    cursor: pointer;
+}
+/* =========================
+   BACKGROUND IMAGE
+========================= */
+
+.project-background {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+     z-index: 10001;
+}
+/* =========================
+   FOUR BACKGROUND IMAGES
+========================= */
+
+/* Matera */
+.project-card1 .project-background {
+    background-image: url("https://cdn.prod.website-files.com/67aca0c732855fc2a1f2c4fc/68bb0be00336912e360b324f_main%20case%20cover%20matera%20(1)-p-2000.webp");
+}
+
+/* Chance */
+.project-card2 .project-background {
+    background-image: url("https://cdn.prod.website-files.com/67aca0c732855fc2a1f2c4fc/68bae5b9f22246585fe911d0_chance-cover-desktop-p-2000.webp");
+}
+
+/* Silvr */
+.project-card3 .project-background {
+    background-image: url("https://cdn.prod.website-files.com/67aca0c732855fc2a1f2c4fc/68beb68ead192a24f9ad4372_silvr%20case%20cover%20(1)-p-2000.webp");
+}
+
+/* Intramuros */
+.project-card4 .project-background {
+    background-image: url("https://cdn.prod.website-files.com/67aca0c732855fc2a1f2c4fc/68bb1c497ad001257f2e727f_intramuros-cover-case-home%20(1)-p-2000.webp");
+}
+/* =========================
+   VIDEO IN CENTER
+========================= */
+
+.project-background video {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 80%;
+    height: 40%;
+    transform: translate(-50%, -50%);
+    object-fit: cover;
+    display: block;
+    border-radius: 4px;
+    opacity: 0;
+    visibility: hidden;
+    z-index: 10001;
+    pointer-events: none;
+    transition: opacity 0.25s ease;
+}
+/* ------------------
+service section
+----------------------- */
+
+.services-section {
+    position: relative;
+    width: 100%;
+    min-height: 150vh;
+    background-color: #E4E4E4;
+    overflow: hidden;
+      letter-spacing: -5px;
+}
+.service-heading p{
+    font-size: 14px;
+    letter-spacing: 4px;
+    background: transparent;
+    font-family: "Mixtape", sans-serif;
+    font-weight: 400;
+    padding: 10rem 2rem;
+}
+
+/* =========================
+   SERVICES LIST
+========================= */
+.services-list {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* =========================
+   SERVICE ITEM
+========================= */
+.service-item {
+    position: relative;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+/* =========================
+   SERVICE TEXT
+========================= */
+
+.service-item h2 {
+    margin: 0;
+    padding: 0;
+    font-family: "Mixtape Extra Condensed", sans-serif;
+    font-size: 8vw;
+    font-weight: 800;
+    line-height: 0.79;
+    text-align: center;
+    color: #c4c4c4;
+    white-space: nowrap;
+    transition:
+        color 0.3s ease,
+        transform 0.3s ease;
+    z-index: 2;
+}
+/* =========================
+   VIDEO
+========================= */
+
+.service-video {
+    position: absolute;
+    width: 320px;
+    height: 300px;
+    overflow: hidden;
+    border-radius: 8px;
+    opacity: 0;
+    pointer-events: none;
+    z-index: 5;
+    transition:
+        opacity 0.35s ease,
+        transform 0.35s ease;
+}
+.service-video video {
+    width: 100%; 
+    object-fit: cover;
+    display: block;
+}
+/* =========================
+   VIDEO POSITIONS
+========================= */
+
+.video-1 {
+    left: 2%;
+    transform: rotate(-5deg) scale(0.9);
+}
+
+.video-2 {
+    left: 2%;
+    transform: rotate(-5deg) scale(0.9);
+}
+
+.video-3 {
+    left: 2%;
+    transform: rotate(4deg) scale(0.9);
+}
+
+.video-4 {
+    left: 2%;
+    transform: rotate(-4deg) scale(0.9);
+}
+
+.video-5 {
+    left: 2%;
+    transform: rotate(-6deg) scale(0.9);
+}
+
+.video-6 {
+    left: 2%;
+    transform: rotate(6deg) scale(0.9);
+}
+/* =========================
+   HOVER
+========================= */
+
+.service-item:hover .service-video {
+    opacity: 1;
+    transform: rotate(0deg) scale(1);
+}
+
+.service-item:hover h2 {
+    color: #111;
+}
+.see-all-items p{
+    font-size: 14px;
+    letter-spacing: 4px;
+    background: transparent;
+    font-family: "Mixtape", sans-serif;
+    font-weight: 400;
+    padding: 10rem 2rem;
+    cursor: pointer;
+}
+/* ========================================
+   LET'S WORK TOGETHER SECTION
+======================================== */
+
+.work-section {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    padding: 7rem 20px 25px;
+    background: #E4E4E4;
+    overflow: hidden;
+}
+/* ========================================
+   LOGOS
+======================================== */
+
+.work-logos {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 5px;
+    margin-bottom: 15rem;
+    background: transparent;
+}
+
+.work-logo {
+    background: transparent;
+    color: #111;
+
+    white-space: nowrap;
+
+    display: flex;
+    align-items: center;
+}
+
+
+/* QONTO */
+
+.qonto-logo {
+    font-family: Arial, sans-serif;
+    font-size: 4.3vw;
+    font-weight: 700;
+    letter-spacing: -4px;
+}
+/* MATERIA */
+
+.materia-logo {
+    font-family: Arial, sans-serif;
+    font-size: 4vw;
+    font-weight: 700;
+    letter-spacing: -3px;
+}
+
+.materia-symbol {
+    font-size: 5vw;
+    margin-right: 8px;
+}
+/* CHANCE */
+
+.chance-logo {
+    font-family: Arial, sans-serif;
+    font-size: 4vw;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+/* SILVR */
+
+.silvr-logo {
+    font-family: Arial, sans-serif;
+    font-size: 3vw;
+    font-weight: 700;
+
+    border: 4px solid #111;
+    border-radius: 50px;
+
+    padding: 5px 22px;
+
+    letter-spacing: 2px;
+}
+/* ALAN */
+
+.alan-logo {
+    font-family: Arial, sans-serif;
+    font-size: 4vw;
+    font-weight: 700;
+    gap: 10px;
+}
+
+.alan-face {
+    font-family: Arial, sans-serif;
+    font-size: 2vw;
+    letter-spacing: -7px;
+}
+/* ========================================
+   MAIN AREA
+======================================== */
+
+.work-main {
+    width: 100%;
+
+    display: grid;
+    grid-template-columns: 55% 45%;
+
+    background: transparent;
+}
+
+
+/* ========================================
+   LEFT SIDE
+======================================== */
+
+.work-left {
+    position: relative;
+    background: transparent;
+}
+/* BIG TITLE */
+.work-title {
+    position: relative;
+    margin: 0;
+    font-family: "Mixtape Extra Condensed", sans-serif;
+    font-size: 10vw;
+    font-weight: 800;
+    line-height: 0.82;
+    letter-spacing: -5px;
+    color: #111;
+    background: transparent;
+    z-index: 2;
+}
+
+.work-title p{
+    margin-left: 21%
+}
+
+
+/* IMAGE */
+
+.work-image {
+    position: absolute;
+    top: 140px;
+    left: 0;
+    bottom: -18px;
+
+    width: 160px;
+    height: 105px;
+
+    overflow: hidden;
+
+    border-radius: 6px;
+
+    z-index: 5;
+
+    background: transparent;
+}
+.work-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    background: transparent;
+}
+/* ========================================
+   RIGHT SIDE
+======================================== */
+
+.work-right {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding-top: 10px;
+    background: transparent;
+}
+/* DESCRIPTION */
+.work-description {
+    margin: 0;
+    font-family: "Mixtape", sans-serif;
+    font-size: 22px;
+    line-height: 1.35;
+    letter-spacing: -0.5px;
+    color: #111;
+    background: transparent;
+}
+/* SAY HELLO */
+
+.work-contact {
+    margin-top: 55px;
+
+    display: inline-flex;
+    align-items: center;
+
+    gap: 15px;
+
+    text-decoration: none;
+
+    font-family: "Mixtape", sans-serif;
+
+    font-size: 13px;
+
+    letter-spacing: 4px;
+
+    color: #111;
+
+    background: transparent;
+
+    transition: opacity 0.3s ease;
+}
+
+.work-contact span {
+    font-size: 22px;
+    letter-spacing: 0;
+    background: transparent;
+    transition: transform 0.3s ease;
+}
+
+.work-contact:hover {
+    opacity: 0.5;
+}
+
+.work-contact:hover span {
+    transform: translateX(8px);
+}
+/* BLUE DOT */
+.work-blue-dot {
+    position: absolute;
+    top: 135px;
+    left: 230px;
+    width: 19px;
+    height: 19px;
+    border-radius: 50%;
+    background: blue;
+    animation: work-dot-pulse 2s ease-in-out infinite;
+}
+
+@keyframes work-dot-pulse {
+    0%,
+    100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.15);
+    }
+}
+/* ========================================
+   FOOTER
+======================================== */
+
+.work-footer {
+    position: absolute;
+
+    left: 20px;
+    right: 20px;
+    bottom: 25px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background: transparent;
+}
+
+.work-footer p {
+    margin: 0;
+
+    font-family: "Mixtape", sans-serif;
+
+    font-size: 13px;
+
+    letter-spacing: 4px;
+
+    color: #111;
+
+    background: transparent;
+}
+
+.work-footer-right {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    background: transparent;
+}
+
+.work-footer-right p {
+    background: transparent;
+}
+/* ========================================
+   WHATSAPP BUTTON
+======================================== */
+.whatsapp-button {
+    position: fixed;
+    right: 25px;
+    bottom: 60px;
+    width: 62px;
+    height: 62px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: blue;
+    text-decoration: none;
+    z-index: 10001;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.whatsapp-button span {
+    font-family: Arial, sans-serif;
+    font-size: 38px;
+    color: rgb(230, 226, 226);
+    background: transparent;
+}
+
+ 
+/* ========================================
+   RESPONSIVE
+======================================== */
+
+@media (max-width: 900px) {
+
+    .work-section {
+        min-height: 100vh;
+        padding-top: 5rem;
+    }
+
+    .work-logos {
+        gap: 20px;
+
+        margin-bottom: 10rem;
+
+        overflow: hidden;
+    }
+
+    .qonto-logo {
+        font-size: 5vw;
+    }
+
+    .materia-logo {
+        font-size: 5vw;
+    }
+
+    .chance-logo {
+        font-size: 5vw;
+    }
+
+    .silvr-logo {
+        font-size: 4vw;
+    }
+
+    .alan-logo {
+        font-size: 5vw;
+    }
+
+    .work-main {
+        grid-template-columns: 1fr;
+    }
+
+    .work-title {
+        font-size: 18vw;
+        letter-spacing: -4px;
+    }
+
+    .work-image {
+        position: relative;
+        margin-top: -5px;
+        width: 180px;
+        height: 120px;
+    }
+
+    .work-right {
+        margin-top: 5rem;
+        padding-bottom: 8rem;
+    }
+
+    .work-description {
+        font-size: 20px;
+    }
+
+    .work-blue-dot {
+        top: 125px;
+        left: 220px;
+    }
+
+    .work-footer {
+        position: relative;
+
+        left: auto;
+        right: auto;
+        bottom: auto;
+
+        margin-top: 3rem;
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 20px;
+    }
+
+    .work-footer-right {
+        width: 100%;
+        justify-content: space-between;
+        gap: 10px;
+    }
+}
+@media (max-width: 600px) {
+    .work-section {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+    .work-logos {
+        justify-content: flex-start;
+        gap: 35px;
+        overflow-x: auto;
+        scrollbar-width: none;
+        margin-bottom: 8rem;
+    }
+
+    .work-logos::-webkit-scrollbar {
+        display: none;
+    }
+
+    .work-logo {
+        flex-shrink: 0;
+    }
+
+    .qonto-logo,
+    .materia-logo,
+    .chance-logo,
+    .alan-logo {
+        font-size: 8vw;
+    }
+
+    .silvr-logo {
+        font-size: 6vw;
+    }
+
+    .work-title {
+        font-size: 21vw;
+        line-height: 0.8;
+        letter-spacing: -3px;
+    }
+
+    .work-image {
+        width: 150px;
+        height: 105px;
+    }
+
+    .work-description {
+        font-size: 18px;
+    }
+
+    .work-contact {
+        margin-top: 40px;
+    }
+
+    .work-blue-dot {
+        left: 200px;
+        top: 110px;
+    }
+
+    .work-footer p {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    .work-footer-right {
+        gap: 15px;
+    }
+
+    .whatsapp-button {
+        width: 60px;
+        height: 60px;
+        right: 15px;
+        bottom: 15px;
+    }
+
+    .whatsapp-button span {
+        font-size: 30px;
+    }
+}
+ 
+/* ========================================
+   PROJECT PREVIEW STRIP
+======================================== */
+
+.footer-projects {
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(6, 1fr);
+
+    gap: 38px;
+
+    margin-bottom: 6rem;
+
+    background: transparent;
+}
+.footer-project {
+    width: 100%;
+    height: 165px;
+    overflow: hidden;
+    border-radius: 7px;
+    background: transparent;
+    cursor: pointer;
+    transition: transform 0.4s ease;
+}
+
+
+.footer-project video {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    background: transparent;
+
+    transition: transform 0.6s ease;
+}
+
+ 
+
+/* ========================================
+   FOOTER CONTENT
+======================================== */
+
+.footer-content {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 55% 45%;
+    background: transparent;
+}
+/* ========================================
+   LEFT SIDE
+======================================== */
+
+.footer-left {
+    background: transparent;
+}
+/* ========================================
+   NAVIGATION
+======================================== */
+.footer-nav,
+.footer-secondary-nav {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    background: transparent;
+}
+.footer-nav a,
+.footer-secondary-nav a {
+    font-family: "Mixtape", sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    letter-spacing: 4px;
+    line-height: 1.55;
+    text-decoration: none;
+
+    color: #222;
+
+    background: transparent;
+
+    transition:
+        opacity 0.3s ease,
+        transform 0.3s ease;
+}
+.footer-nav a:hover,
+.footer-secondary-nav a:hover {
+    opacity: 0.45;
+    transform: translateX(6px);
+}
+/* SECONDARY LINKS */
+
+.footer-secondary-nav {
+    margin-top: 3rem;
+}
+/* ========================================
+   RIGHT SIDE
+======================================== */
+.footer-right {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    background: transparent;
+}
+/* DESCRIPTION */
+.footer-description,
+.footer-question {
+    max-width: 650px;
+    margin: 0;
+    font-family: "Mixtape", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.35;
+
+    letter-spacing: 4px;
+
+    color: #222;
+
+    background: transparent;
+}
+
+
+/* QUESTION */
+
+.footer-question {
+    margin-top: 3.5rem;
+}
+
+
+/* ========================================
+   LET'S TALK
+======================================== */
+
+.footer-talk {
+    margin-top: 3.5rem;
+    font-family: "Mixtape", sans-serif;
+    font-size: 17px;
+    letter-spacing: 4px;
+    color: #222;
+    text-decoration: none;
+    background: transparent;
+    transition: opacity 0.3s ease;
+}
+
+
+.footer-talk:hover {
+    opacity: 0.45;
+}
+/* ========================================
+   EMAIL
+======================================== */
+.footer-email {
+    margin-top: 3.5rem;
+    font-family: "Mixtape", sans-serif;
+    font-size: 17px;
+    letter-spacing: 4px;
+    color: #222;
+    text-decoration: none;
+    background: transparent;
+    transition: opacity 0.3s ease;
+}
+
+
+.footer-email:hover {
+    opacity: 0.45;
+}
+
+
+/* ========================================
+   COPYRIGHT
+======================================== */
+
+.footer-copyright {
+    margin-top: 3.5rem;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 2px;
+
+    background: transparent;
+}
+.footer-copyright p {
+    margin: 0;
+    font-family: "Mixtape", sans-serif;
+    font-size: 17px;
+    line-height: 1.4;
+    letter-spacing: 4px;
+    color: #222;
+    background: transparent;
+}
+/* ========================================
+   TABLET
+======================================== */
+@media (max-width: 1000px) {
+    .final-footer {
+        padding-top: 5rem;
+    }
+    .footer-projects {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+        margin-bottom: 5rem;
+    }
+
+    .footer-project {
+        height: 150px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .footer-nav a,
+    .footer-secondary-nav a,
+    .footer-description,
+    .footer-question,
+    .footer-talk,
+    .footer-email,
+    .footer-copyright p {
+        font-size: 14px;
+        letter-spacing: 3px;
+    }
+}
+/* ========================================
+   MOBILE
+======================================== */
+@media (max-width: 600px) {
+    .final-footer {
+        padding: 4rem 15px 4rem;
+    }
+    /* PROJECTS */
+    .footer-projects {
+        display: flex;
+        gap: 15px;
+        overflow-x: auto;
+
+        margin-bottom: 5rem;
+        padding-bottom: 10px;
+        scrollbar-width: none;
+    }
+    .footer-projects::-webkit-scrollbar {
+        display: none;
+    }
+    .footer-project {
+        flex: 0 0 75vw;
+        height: 150px;
+    }
+    /* CONTENT */
+    .footer-content {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 5rem;
+    }
+    /* NAV */
+    .footer-nav a,
+    .footer-secondary-nav a {
+        font-size: 13px;
+        letter-spacing: 3px;
+        line-height: 1.7;
+    }
+    .footer-secondary-nav {
+        margin-top: 2.5rem;
+    }
+    /* RIGHT */
+    .footer-description,
+    .footer-question,
+    .footer-talk,
+    .footer-email,
+    .footer-copyright p {
+        font-size: 13px;
+        letter-spacing: 3px;
+    }
+
+
+    .footer-question {
+        margin-top: 3rem;
+    }
+
+
+    .footer-talk {
+        margin-top: 3rem;
+    }
+
+
+    .footer-email {
+        margin-top: 3rem;
+    }
+
+
+    .footer-copyright {
+        margin-top: 3rem;
+    }
+}
+/* ========================================
+   NAMMA SECTION
+======================================== */
+.namma-section {
+    position: relative;
+    width: 100%;
+    height: 45vh;
+    min-height: 350px;
+    padding: 0 20px;
+    margin-bottom: 60px;
+    overflow: hidden;
+    display: flex;
+    align-items: flex-end;
+}
+/* ========================================
+   NAMMA TITLE
+======================================== */
+.namma-title-wrap {
+    width: 100%;
+    overflow: hidden;
+ 
+    background: transparent;
+}
+
+
+.namma-title {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    font-family: "Mixtape Extra Condensed", sans-serif;
+    font-size: 33.5vw;
+    font-weight: 800;
+    line-height: 0.72;
+    letter-spacing: -1.5vw;
+    color: #111;
+    background: transparent;
+    white-space: nowrap;
+    cursor:default;
+}
+
+ 
+/* ========================================
+   FINAL FOOTER
+======================================== */
+
+.final-footer {
+    width: 100%;
+    min-height: 100vh;
+    padding: 7rem 20px 5rem;
+
+    overflow: hidden;
+}
+
+.site-footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 70px;
+    padding: 0 20px;
+    z-index: 10001;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: transparent;
+    border-top: 0 solid transparent;
+}
+/* ========================================
+   FOOTER TEXT
+======================================== */
+.site-footer p {
+    margin: 0;
+    padding: 0;
+    background: transparent;
+    font-family: "Mixtape", sans-serif;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1;
+    letter-spacing: 4px;
+    color: #111;
+    white-space: nowrap;
+}
+/* ========================================
+   RIGHT FOOTER
+======================================== */
+.site-footer-right {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    background: transparent;
+}
+/* ========================================
+   TABLET
+======================================== */
+@media (max-width: 1000px) {
+    .namma-section {
+        height: 38vh;
+        min-height: 280px;
+    }
+    .namma-title {
+        font-size: 31vw;
+    }
+    .site-footer p {
+        font-size: 11px;
+        letter-spacing: 3px;
+    }
+}
+
+
+/* ========================================
+   MOBILE
+======================================== */
+
+@media (max-width: 600px) {
+
+    .namma-section {
+        height: 30vh;
+        min-height: 180px;
+        padding: 0 15px;
+    }
+
+    .namma-title {
+        font-size: 30vw;
+        letter-spacing: -1.2vw;
+    }
+    .site-footer {
+        height: auto;
+        min-height: 90px;
+        padding: 20px 10px;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: center;
+        gap: 15px;
+    }
+    .site-footer p {
+        font-size: 9px;
+        letter-spacing: 2px;
+    }
+    .site-footer-right {
+        width: 100%;
+        justify-content: space-between;
+        gap: 15px;
+    }
+}
+
+
+
+
+
+/* ========================================
+   DETAIL / PLAYGROUND IMAGE POP EFFECT
+======================================== */
+
+.detail-trigger,
+.playground-trigger {
+    position: relative;
+    cursor: pointer;
+
+    text-decoration: underline;
+    text-decoration-thickness: 4px;
+    text-underline-offset: 3px;
+}
+
+
+/* Individual popup image */
+
+.detail-pop-image {
+    position: fixed;
+
+    width: var(--width);
+    height: var(--height);
+
+    object-fit: cover;
+
+    pointer-events: none;
+
+    z-index: 10050;
+
+    border-radius: 4px;
+
+    opacity: 0;
+
+    transform-origin: center center;
+
+    animation: detailImagePop 1.4s cubic-bezier(.16, 1, .3, 1) forwards;
+}
+
+/* Different entrance animation */
+
+@keyframes detailImagePop {
+
+    0% {
+        opacity: 0;
+        transform:
+            translate(-50%, -50%)
+            scale(0.2)
+            rotate(var(--start-rotation));
+    }
+
+    25% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity: 1;
+        transform:
+            translate(-50%, -50%)
+            scale(1)
+            rotate(var(--rotation));
+    }
+}
+
+
+/* Fade out after staying on screen */
+
+.detail-pop-image.fade-out {
+    animation: detailImageFade 0.5s ease forwards;
+}
+
+@keyframes detailImageFade {
+
+    from {
+        opacity: 1;
+        transform:
+            translate(-50%, -50%)
+            scale(1)
+            rotate(var(--rotation));
+    }
+
+    to {
+        opacity: 0;
+        transform:
+            translate(-50%, -50%)
+            scale(0.9)
+            rotate(var(--rotation));
+    }
+}
